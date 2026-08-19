@@ -90,14 +90,14 @@ export default function AgentsAndTestimonials() {
   );
 
   return (
-    <div className="w-full bg-[#f8faff] text-slate-800 font-sans selection:bg-[#c3a878] selection:text-white">
+    <div className="w-full bg-[#f8faff] text-slate-800 font-bon-serif selection:bg-[#c3a878] selection:text-white">
       
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 pt-8 sm:pt-8 pb-16">
         <div className="mb-12">
-          <span className="flex text-3xl sm:text-4xl lg:text-5xl text-[#c3a878] font-serif italic tracking-wide">
+          <span className="flex text-3xl sm:text-4xl lg:text-5xl text-[#c3a878] font-bon-script italic tracking-wide">
             Explore
           </span>
-          <h2 className="text-start text-3xl sm:text-4xl lg:text-5xl text-slate-900 font-serif font-normal -mt-1 sm:-mt-2">
+          <h2 className="text-start text-3xl sm:text-4xl lg:text-5xl text-slate-900 font-bon-serif -mt-1 sm:-mt-2">
             Our Agents
           </h2>
         </div>
@@ -136,10 +136,10 @@ export default function AgentsAndTestimonials() {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-16 pb-20 sm:pb-28">
         <div className="flex items-end justify-between mb-12">
           <div>
-            <span className="flex text-3xl sm:text-4xl lg:text-5xl text-[#c3a878] font-serif italic tracking-wide">
+            <span className="flex text-3xl sm:text-4xl lg:text-5xl text-[#c3a878] font-bon-script italic tracking-wide">
               Explore
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl text-slate-900 font-serif font-normal -mt-1 sm:-mt-2">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl text-slate-900 font-bon-serif -mt-1 sm:-mt-2">
               Our Testimonials
             </h2>
           </div>
@@ -175,7 +175,7 @@ export default function AgentsAndTestimonials() {
                   ))}
                 </div>
 
-                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed font-normal mb-8">
+                <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mb-8">
                   &ldquo;{item.quote}&rdquo;
                 </p>
               </div>

@@ -69,23 +69,13 @@ body {
   background-color: #fff;
 }
 
-@layer base {
-  body {
-    @apply font-sans bg-[#fbfbfd] text-slate-800 antialiased selection:bg-[#c3a878] selection:text-white;
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-serif;
-  }
-}
-
 /* Custom script utility if not using tailwind class directly */
 .font-bonvivant-script {
-  font-family: 'Bon Vivant Script', cursive;
+  font-family: 'Bon Vivant Script';
 }
 
 .font-bonvivant-serif {
-  font-family: 'Bon Vivant Serif', Georgia, serif;
+  font-family: 'Bon Vivant Serif';
 }
 
 h1,

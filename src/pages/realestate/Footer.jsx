@@ -56,10 +56,10 @@ export default function FooterWithCTA() {
   };
 
   return (
-    <footer className="w-full font-sans">
+    <footer className="w-full font-bon-serif">
       <div className="w-full bg-[#c3a878] py-6 sm:py-6 px-4 sm:px-12 lg:px-12">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 sm:gap-8">
-          <h2 className="text-white font-serif text-3xl sm:text-4xl lg:text-3xl font-light tracking-wide text-center sm:text-left">
+          <h2 className="text-white text-3xl sm:text-4xl lg:text-3xl font-light tracking-wide text-center sm:text-left">
             Do you have Questions ?
           </h2>
 
@@ -136,13 +136,13 @@ export default function FooterWithCTA() {
             {submitted ? (
               <div className="py-12 flex flex-col items-center justify-center text-center space-y-3">
                 <CheckCircle2 className="w-12 h-12 text-[#c3a878] animate-bounce" />
-                <h4 className="text-xl font-serif text-white">Message Received!</h4>
+                <h4 className="text-xl text-white">Message Received!</h4>
                 <p className="text-xs text-slate-400">Our team will get back to you shortly.</p>
               </div>
             ) : (
               <>
                 <div className="mb-6">
-                  <h3 className="text-2xl font-serif font-normal text-white">
+                  <h3 className="text-2xl font-normal text-white">
                     Connect with Us
                   </h3>
                   <p className="text-xs text-slate-400 mt-1">

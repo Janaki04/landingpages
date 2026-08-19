@@ -91,8 +91,8 @@ export default function RealEstateHero() {
   };
 
   return (
-    <div className="relative min-h-screen bg-[#fff] flex flex-col font-sans selection:bg-[#c3a878] selection:text-white">
-      <div className="relative min-h-[90vh] lg:min-h-[88vh] flex flex-col overflow-hidden">
+    <div className="relative min-h-screen bg-[#fff] flex flex-col font-bon-serif selection:bg-[#c3a878] selection:text-white">
+      <div className="relative min-h-[90vh] lg:min-h-[80vh] flex flex-col overflow-hidden">
         {slides.map((slide, idx) => (
           <div
             key={slide.id}
@@ -141,7 +141,7 @@ export default function RealEstateHero() {
               </button>
             </div>
             <div className="col-span-12 lg:col-span-11 lg:pl-10 space-y-4 max-w-2xl">
-              <h2 className="text-[#c3a878] text-3xl sm:text-4xl md:text-5xl font-bon-script italic tracking-wide font-normal">
+              <h2 className="text-[#c3a878] text-3xl sm:text-4xl md:text-5xl font-bon-script italic tracking-wide">
                 {slides[currentSlide].title}
               </h2>
               <h1 className="text-white text-3xl sm:text-5xl md:text-5xl font-bon-serif font-light leading-[1.15] tracking-tight">
@@ -164,7 +164,7 @@ export default function RealEstateHero() {
               <MapPin className="w-5 h-5" />
             </div>
             <div className="flex flex-col flex-1 min-w-0">
-              <label className="text-xs font-bold text-slate-900 tracking-wider">Location</label>
+              <label className="flex text-xs font-bold text-slate-900 tracking-wider">Location</label>
               <input
                 type="text"
                 value={filters.location}
@@ -179,7 +179,7 @@ export default function RealEstateHero() {
               <DollarSign className="w-5 h-5" />
             </div>
             <div className="flex flex-col flex-1 min-w-0">
-              <label className="text-xs font-bold text-slate-900 tracking-wider">Price</label>
+              <label className="flex text-xs font-bold text-slate-900 tracking-wider">Price</label>
               <input
                 type="text"
                 value={filters.price}
@@ -194,7 +194,7 @@ export default function RealEstateHero() {
               <Home className="w-5 h-5" />
             </div>
             <div className="flex flex-col flex-1 min-w-0">
-              <label className="text-xs font-bold text-slate-900 tracking-wider">Type of Property</label>
+              <label className="text-xs flex font-bold text-slate-900 tracking-wider">Type of Property</label>
               <select
                 value={filters.type}
                 onChange={(e) => setFilters({ ...filters, type: e.target.value })}
@@ -214,7 +214,7 @@ export default function RealEstateHero() {
               className="w-full bg-[#c3a878] hover:bg-[#b09464] active:scale-[0.98] transition-all text-white font-medium py-3.5 px-6 rounded-xl flex items-center justify-center gap-2.5 shadow-md shadow-[#c3a878]/25"
             >
               <Search className="w-4 h-4 text-white/90" />
-              <span className="text-sm tracking-wide">Search</span>
+              <span className="text-start text-sm tracking-wide">Search</span>
             </button>
           </div>
 

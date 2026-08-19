@@ -120,7 +120,7 @@ export default function LatestProperty() {
   };
 
   return (
-    <section className="w-full bg-[#fbfbfd] py-16 sm:py-24 px-4 sm:px-6 lg:px-16 font-bon-script">
+    <section className="w-full bg-[#fbfbfd] py-16 sm:py-24 px-4 sm:px-6 lg:px-16 font-bon-serif">
       <div className="max-w-7xl mx-auto">
         
         <div className="flex items-end justify-between mb-12 sm:mb-16">

@@ -93,15 +93,15 @@ export default function ExploreCities() {
   );
 
   return (
-    <section className="w-full bg-white py-2 px-4 sm:px-6 lg:px-16 font-sans">
+    <section className="w-full bg-white py-2 px-4 sm:px-6 lg:px-16 font-bon-serif">
       <div className="max-w-7xl mx-auto">
         
         <div className="flex items-end justify-between mb-10 sm:mb-12">
           <div>
-            <span className="block text-3xl sm:text-4xl lg:text-5xl text-[#c3a878] font-serif italic tracking-wide">
+            <span className="block text-3xl sm:text-4xl lg:text-5xl text-[#c3a878] font-bon-script italic tracking-wide">
               Explore
             </span>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl text-slate-900 font-serif font-normal -mt-1 sm:-mt-2">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl text-slate-900 font-bon-serif -mt-1 sm:-mt-2">
               Cities
             </h2>
           </div>

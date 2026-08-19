@@ -6,7 +6,7 @@ export default function AboutUs() {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
 
   return (
-    <section className="relative w-full bg-white py-2 sm:py-24 px-4 sm:px-6 lg:px-8 overflow-hidden font-sans">
+    <section className="relative w-full bg-white pb-16 px-4 sm:px-6 lg:px-8 overflow-hidden font-bon-serif">
       
       <div className="max-w-6xl mx-auto relative flex flex-col items-center text-center">
         
@@ -20,7 +20,7 @@ export default function AboutUs() {
               d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0"
               fill="none"
             />
-            <text className="text-[7.5px] uppercase tracking-[4px] fill-slate-700 font-light">
+            <text className="text-[7.5px] uppercase tracking-[4px] fill-slate-700">
               <textPath href="#circlePath" startOffset="0%">
                 • EXPLORE THE CITY • EXPLORE THE CITY
               </textPath>
@@ -28,11 +28,11 @@ export default function AboutUs() {
           </svg>
         </div>
 
-        <h2 className="text-4xl sm:text-5xl md:text-6xl text-[#c3a878] font-serif italic tracking-wide mb-6">
+        <h2 className="text-4xl sm:text-5xl md:text-6xl text-[#c3a878] font-bon-script italic tracking-wide mb-6">
           About Us
         </h2>
 
-        <p className="max-w-2xl text-slate-600 text-xs sm:text-sm md:text-[15px] leading-relaxed font-light mb-8">
+        <p className="max-w-2xl text-slate-600 text-xs sm:text-sm md:text-[15px] leading-relaxed  mb-8">
           It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a more-or-less normal distribution of letters, as opposed to using &apos;Content here, content here&apos;, making it look like readable English.
         </p>
 
@@ -60,7 +60,7 @@ export default function AboutUs() {
               className="group/btn relative flex items-center justify-center w-28 h-28 sm:w-36 sm:h-36 rounded-full bg-white/30 backdrop-blur-md border border-white/50 shadow-xl transition-all duration-300 hover:scale-110 hover:bg-white/40 active:scale-95"
             >
               <div className="absolute inset-2 rounded-full border border-white/40 pointer-events-none" />
-              <span className="text-white font-serif text-lg sm:text-2xl tracking-wider font-light drop-shadow-md">
+              <span className="text-white font-bon-script text-lg sm:text-2xl tracking-wider  drop-shadow-md">
                 Play
               </span>
             </button>
