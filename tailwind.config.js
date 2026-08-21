@@ -11,6 +11,10 @@ module.exports = {
         
         'bon-serif': ['"Bon Vivant Serif"', 'Georgia',],
 
+        "outfit": ['Outfit', 'sans-serif'],
+
+        "raleway": ['Raleway', 'sans-serif'],
+
       },
     },
   },

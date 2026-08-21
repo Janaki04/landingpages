@@ -6,13 +6,15 @@ import './App.css'
 import Layout from './pages/realestate/Layout'
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import MainDashboard from './pages/MainDashboard'
 
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
-   <Layout/>
+   {/* <Layout/> */}
+   <MainDashboard/>
      <ToastContainer
         position="top-right"
         autoClose={3000}

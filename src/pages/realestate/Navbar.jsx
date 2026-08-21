@@ -11,7 +11,7 @@ import {
   Compass
 } from 'lucide-react';
 import logo from "../../assets/Group 1077.png";
-import AuthModal from "../../components/AuthModal";
+import AuthModal from "./AuthModal";
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
